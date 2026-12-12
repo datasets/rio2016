@@ -132,7 +132,7 @@
     {
       "name": "athletes-by-sport",
       "title": "Athletics fielded one in five of the athletes at Rio 2016",
-      "description": "Number of athletes at the Rio 2016 Olympic Games, by sport. Aquatics covers swimming, diving, water polo and synchronised swimming.",
+      "description": "Number of athletes at the Rio 2016 Olympic Games, by sport. Aquatics groups swimming, diving and water polo.",
       "resources": [
         "athletes"
       ],
