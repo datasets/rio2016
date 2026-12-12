@@ -175,7 +175,15 @@
             "type": "quantitative",
             "axis": {
               "title": "Athletes",
-              "format": ","
+              "format": ",.0f",
+              "values": [
+                0,
+                500,
+                1000,
+                1500,
+                2000,
+                2500
+              ]
             }
           },
           "tooltip": [
@@ -187,7 +195,7 @@
               "field": "athletes",
               "type": "quantitative",
               "title": "Athletes",
-              "format": ","
+              "format": ",.0f"
             }
           ]
         }
