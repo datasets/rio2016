@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/rio2016"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This dataset includes the official statistics on the 11,538 athletes (6,333 men and 5,205 women) and 306 events at the 2016 Olympic Games in Rio de Janeiro. The data was taken from the [Rio 2016 website][rio], which has since been deleted. You can read more about that in a blog post, ["Data for the 2016 Olympic Games in Rio de Janeiro"][blg].
+Michael Phelps won five golds at Rio 2016, more than any other of its 11,500 athletes. Every athlete at the 2016 Olympic Games in Rio de Janeiro, with nationality, sport, height, weight and medals, plus the 306 events.
+
+The official statistics cover 11,538 athletes (6,333 men and 5,205 women) and 306 events. The data was taken from the [Rio 2016 website][rio], which has since been deleted. You can read more about that in a blog post, ["Data for the 2016 Olympic Games in Rio de Janeiro"][blg].
 
 * [Download the athlete data as a CSV][ath]
 * [Download the event data as a CSV][evt]

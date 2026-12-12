@@ -1,7 +1,7 @@
 {
   "name": "rio2016",
-  "title": "Rio 2016 Olympic Games Athletes and Events",
-  "description": "Official statistics on athletes and events from the 2016 Olympic Games in Rio de Janeiro.",
+  "title": "Rio 2016 Olympic Athletes and Events",
+  "description": "Michael Phelps won five golds at Rio 2016, more than any other of its 11,500 athletes. Every athlete at the 2016 Olympic Games in Rio de Janeiro, with nationality, sport, height, weight and medals, plus the 306 events.",
   "profile": "data-package",
   "licenses": [
     {
@@ -127,5 +127,71 @@
       }
     }
   ],
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "views": [
+    {
+      "name": "athletes-by-sport",
+      "title": "Athletics fielded one in five of the athletes at Rio 2016",
+      "description": "Number of athletes at the Rio 2016 Olympic Games, by sport. Aquatics covers swimming, diving, water polo and synchronised swimming.",
+      "resources": [
+        "athletes"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 620,
+        "transform": [
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "athletes"
+              }
+            ],
+            "groupby": [
+              "sport"
+            ]
+          },
+          {
+            "calculate": "upper(substring(datum.sport,0,1))+substring(datum.sport,1)",
+            "as": "Sport"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "Sport",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "athletes",
+            "type": "quantitative",
+            "axis": {
+              "title": "Athletes",
+              "format": ","
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Sport",
+              "type": "nominal"
+            },
+            {
+              "field": "athletes",
+              "type": "quantitative",
+              "title": "Athletes",
+              "format": ","
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
